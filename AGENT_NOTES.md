@@ -5,58 +5,6 @@
 (empty, ready for entries)
 
 ---
-## Review: 2026-08-26 19:51:56
-
-**Task:** weekly scheduled review
-
-**Problems encountered:** (none recorded)
-
-**Inefficiencies:** (none recorded)
-
-**Lessons learned:** (none recorded)
-
-**Changes applied:** (none recorded)
-
----
-## Review: 2026-09-02 20:48:05
-
-**Task:** weekly scheduled review
-
-**Problems encountered:** (none recorded)
-
-**Inefficiencies:** (none recorded)
-
-**Lessons learned:** (none recorded)
-
-**Changes applied:** (none recorded)
-
----
-## Review: 2026-09-09 20:43:46
-
-**Task:** weekly scheduled review
-
-**Problems encountered:** (none recorded)
-
-**Inefficiencies:** (none recorded)
-
-**Lessons learned:** (none recorded)
-
-**Changes applied:** (none recorded)
-
----
-## Review: 2026-09-16 21:04:43
-
-**Task:** weekly scheduled review
-
-**Problems encountered:** (none recorded)
-
-**Inefficiencies:** (none recorded)
-
-**Lessons learned:** (none recorded)
-
-**Changes applied:** (none recorded)
-
----
 ## Review: 2026-09-23 21:19:20
 
 **Task:** weekly scheduled review
